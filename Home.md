@@ -1,6 +1,9 @@
 # launchcontainers (draft)
 
-We use this python scripts to create the folder structures and launch Singularity containers.
+This reposotory comprises codes to do the following:
+* convert images from Dicom to Nifti and organized in BIDS structure using heudicom docker container.
+* create symbolic links of data for running containers.
+* launch containers: anaROIs, RTP-preproc and RTP-pipeline.
 
 
 
