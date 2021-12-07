@@ -26,7 +26,16 @@ mniroizip: if you want to use MNI space ROIs for rtp-pipeline, define it, so ana
 pre_fs:True if you finished anatROIs.
 pretoofs: anatrois_xx, the container with version used in the finished anatROIs step.
 preanaylsisfs: analysis code used in existing anatROIs results.
+prefs_zipname: the zip file prefix that contains recon-all results from freesurfer
+pretoolpp: the preproc results that are going to feed to rtp-pipeline
+preanalysispp: preproc analysis code
+codedir: the location where the launchcontainers are
+host: host machine to run the computations. You should create an field as BCBL/DIPC in the example.
+logdir: location to store the log files
+tmpdir: location to write temporary files. Important: you must have write permission on this location, otherwise program might fail.
+container: the directory of singularity container files.
 
+BCBL/DIPC are two examples to configure your environment. In those fields you can define the amount of memory/cores to request, which queue to submit the tasks, and the singularity version. Those fields highly depend on your high performance computer system. 
 
 
 
