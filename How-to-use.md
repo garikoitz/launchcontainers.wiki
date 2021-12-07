@@ -34,7 +34,7 @@ variables are explained below:
 **logdir**: location to store the log files
 **tmpdir**: location to write temporary files. Important: you must have write permission on this location, otherwise program might fail.
 **container**: the directory of singularity container files.
-
+```
 BCBL/DIPC are two examples to configure your environment. In those fields you can define the amount of memory/cores to request, which queue to submit the tasks, and the singularity version. Those fields highly depend on your high performance computer system. 
 
 
