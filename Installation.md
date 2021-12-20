@@ -17,11 +17,12 @@ To be able to use the features of this repository, you will need to have the fol
 **docker containers**: huediconv/anaROIs/RTP-preproc/RTP-pipeline
 
 To install docker containers
-in docker:
+
 ```
 # for example, anatrois container
-docker pull garikoitz/anatrois       # latest version
 
+# in docker:
+docker pull garikoitz/anatrois       # latest version
 docker pull garikoitz/anatrois:4.2.7-7.1.1   # specific version
 
 # in singularity:
