@@ -55,8 +55,10 @@ variables are explained below:
 BCBL/DIPC are two examples to configure your environment. In those fields you can define the amount of memory/cores to request, which queue to submit the tasks, and the singularity version. Those fields highly depend on your high performance computer system. qsub_generic.py reads those variables and passes them to qsub_generic.sh and runSingularity.sh. If you want user-defined fields to take effect, you have to adapt those three files correspondingly.
 
 
-
-
+To run it,
+```
+python3 createSymLinks.py example_config_launchcontainer.json
+```
 
 
 
