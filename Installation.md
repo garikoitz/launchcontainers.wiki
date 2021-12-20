@@ -23,7 +23,7 @@ in docker:
 docker pull garikoitz/anatrois       # latest version
 
 docker pull garikoitz/anatrois:4.2.7-7.1.1   # specific version
-```
+
 # in singularity:
 singularity build anatrois.sif docker://garikoitz/anatrois:4.2.7-7.1.1
 ```
