@@ -61,6 +61,10 @@ python3 createSymLinks.py example_config_launchcontainer.json
 ```
 
 
-
+## 3. launch containers: anatROIs, RTP-preproc, and RTP-pipeline.
+before launch corresponding containers, the config.json has to be edited to adapt your environment and aims (see section #2). Once you have done the configuration, you can simply launch the containers by running:
+```
+python3 qsub_generic.py example_config_launchcontainer.json
+```
 
 
