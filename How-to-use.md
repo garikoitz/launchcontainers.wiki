@@ -1,4 +1,5 @@
 # How to use launchcontainers
+https://heudiconv.readthedocs.io/en/latest/
 ## 1. convert dicom to nifti in BIDS by calling heudiconv
 
 **1.1** generate convertall.py
