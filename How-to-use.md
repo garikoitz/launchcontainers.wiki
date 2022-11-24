@@ -1,6 +1,9 @@
 # How to use launchcontainers
 https://heudiconv.readthedocs.io/en/latest/
-## 1. convert dicom to nifti in BIDS by calling heudiconv
+## 1. convert dicom to nifti in BIDS by calling (BIDScoin or heudiconv)
+
+heudiconv: https://heudiconv.readthedocs.io/_/downloads/en/latest/pdf/
+
 
 **1.1** First we need to launch the gear without data to generate convertall.py
 Copy and paste the following code after you edit the right names and paths for your project:
@@ -32,6 +35,29 @@ In the hidden folder ".heudiconv" you will need the following two files: a) "dic
 ```
 # run shell script; basedir, subject ID and session ID should be provided.
 bash step2_heudiconv.sh
+
+export sess=T01
+export basedir="/export/home/glerma/TESTDATA/heuditest/"
+export subj="S001"
+
+module load singularity/3.5.2
+# Then run it after we create the Nifti/code/convertall.py file
+singularity run --bind /bcbl:/bcbl \
+	        --bind  ${basedir}:/base \
+		~/glerma/software/heudiconv \
+		--dicom_dir_template /base/dicom/{subject}/*.dcm \
+		--outdir /base/Nifti/ \
+		--heuristic /base/Nifti/code/convertall.py \
+		--subjects ${subj} \
+		--ses ${sess} \
+		--converter dcm2niix \
+		--bids \
+		--minmeta \
+		--grouping all \
+		--overwrite
+
+
+
 ```
 
 ## 2. create symbolic links of data for running containers.
