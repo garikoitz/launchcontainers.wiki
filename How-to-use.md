@@ -2,7 +2,25 @@
 https://heudiconv.readthedocs.io/en/latest/
 ## 1. convert dicom to nifti in BIDS by calling heudiconv
 
-**1.1** generate convertall.py
+**1.1** First we need to launch the gear without data to generate convertall.py
+Copy and paste the following code after you edit the right names and paths for your project:
+
+```
+# Names and paths to edit
+basedir="/export/home/csouganidis/csouganidis/BH/"
+subj="S001"
+path_to_heudiconv_image="/export/home/csouganidis/csouganidis/BH/heudiconv/heudiconv_0.11.3.sif"
+
+# First run it empty
+singularity run --bind ${basedir}:/base \
+		${path_to_heudiconv_image} \
+		    -d /base/dicom/{subject}/*/*.dcm \
+                    -o /base/Nifti/ \
+                    -f convertall \
+                    -s ${subj} \
+		    --grouping all \
+                    -c none
+
 ```
 # run shell script; basedir and subject ID need to be defined.
 bash step1_emptyheudiconv.sh
