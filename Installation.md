@@ -31,11 +31,9 @@ To be able to use the features of this repository, you will need to have the fol
 
 3) **docker containers**: [heudiconv](https://hub.docker.com/r/nipy/heudiconv)/[anatROIs](https://hub.docker.com/r/garikoitz/anatrois)/[RTP-preproc](https://hub.docker.com/r/garikoitz/rtppreproc)/[RTP-pipeline](https://hub.docker.com/r/garikoitz/rtp-pipeline)
 
-&nbsp;&nbsp;&nbsp;&nbsp;To install docker containers
+&nbsp;&nbsp;&nbsp;&nbsp;For example, to install heudiconv:
 
 ```
-# For example, to install heudiconv container:
-
 # To install heudiconv container in docker:
 docker pull nipy/heudiconv:0.11.6  # version 0.11.6 (not v0.11.6)
 
