@@ -32,7 +32,7 @@ INPUT = "/path/to/folder/containing/dicom/"
 OUTPUT = "/path/to/folder/output/Nifti/"
 ```
 
-_**1.3**_ Third, we are going to select the folders containing the diffusion and the T1w images and create a study bidsmpas, using BIDSmapper as explained in the documentation below:
+_**1.3**_ Third, we are going to select the folders containing the diffusion and the T1w images and create a study bidsmaps, using BIDSmapper as explained in the documentation below:
 https://bidscoin.readthedocs.io/en/stable/workflow.html
 
 To start the BIDS mapper:
@@ -63,6 +63,8 @@ bidscoiner $INPUT $OUTPUT
 
 For instructions on how to use heudidonv, visit:
 https://heudiconv.readthedocs.io/_/downloads/en/latest/pdf/
+
+or see [Installation](Installation)
 
 
 
