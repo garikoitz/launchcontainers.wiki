@@ -64,7 +64,7 @@ bidscoiner $INPUT $OUTPUT
 For instructions on how to use heudidonv, visit:
 https://heudiconv.readthedocs.io/_/downloads/en/latest/pdf/
 
-or see Step 3b. in[Installation](Installation)
+or see Step 3b. in [Installation](Installation)
 
 
 
