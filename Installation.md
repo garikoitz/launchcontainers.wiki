@@ -16,7 +16,7 @@ To be able to use the features of this repository, you will need to have the fol
 
 2) **BIDScoin**
 
-&nbsp;&nbsp;&nbsp;&nbsp;_Option B: docker or singularity, and docker containers_
+&nbsp;&nbsp;&nbsp;&nbsp;_Option B: docker **or** singularity, and docker containers_
 
 &nbsp;&nbsp;&nbsp;&nbsp;2a. **docker** or 2b. **singularity**
 
