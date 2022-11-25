@@ -1,7 +1,7 @@
 # launchcontainers (draft)
 
 This repository comprises codes to do the following:
-* convert images from Dicom to Nifti and organized in BIDS structure using BIDScoin (or heudicom docker container).
+* convert images from Dicom to Nifti and organized in BIDS structure using BIDScoin (or heudiconv docker container).
 * create symbolic links of data for running containers.
 * launch containers: anatROIs, RTP-preproc and RTP-pipeline.
 
