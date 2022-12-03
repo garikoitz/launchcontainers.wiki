@@ -1,4 +1,4 @@
-# launchcontainers (draft)
+# launchcontainers
 
 This repository comprises codes to do the following:
 * convert images from Dicom to Nifti and organized in BIDS structure using BIDScoin (or heudiconv docker container).
