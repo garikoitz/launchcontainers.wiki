@@ -8,26 +8,20 @@ To install, you can simply clone this repository to local.
 ***
 
 # Prerequisites
-To be able to use the features of this repository, you will need to have the following installed.
 
-1) **Python 3.x+**
+## Must installed
 
-&nbsp;&nbsp;&nbsp;&nbsp;2a. **docker** or 2b. **singularity**
+To be able to run launchcontainer, the following software are MUST installed:
 
-&nbsp;&nbsp;&nbsp;&nbsp;To download docker follow this link: https://docs.docker.com/get-docker/ 
+1) **Python 3.10.9+**
 
-&nbsp;&nbsp;&nbsp;&nbsp;_Alternatively_
+2) **singularity 3.5.2+** 
 
-&nbsp;&nbsp;&nbsp;&nbsp;To download singularity follow this link: https://docs.sylabs.io/guides/3.0/user-guide/installation.html 
+&nbsp;&nbsp;&nbsp;&nbsp; To download singularity follow this link: https://docs.sylabs.io/guides/3.0/user-guide/installation.html 
 
+3) **heudiconv**
 
-
-&nbsp;&nbsp;&nbsp;&nbsp;3a. **BIDScoin** or  3b. **heudiconv**
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;To install BIDScoin follow this link: https://bidscoin.readthedocs.io/en/latest/installation.html
-
-&nbsp;&nbsp;&nbsp;&nbsp;_Alternatively_
+&nbsp;&nbsp;&nbsp;&nbsp; (currently we need to use heudiconv to convert the dicom to nifti, in future release, we will try to let launchcontainer launch heudiconv)
 
 &nbsp;&nbsp;&nbsp;&nbsp;To install heudiconv:
 
@@ -43,6 +37,18 @@ singularity build heudiconv_0.11.6.sif docker://nipy/heudiconv:0.11.6
 &nbsp;&nbsp;&nbsp;&nbsp;Or download heudiconv following this link:https://hub.docker.com/r/nipy/heudiconv
 
 
-4) **docker containers**: [anatROIs](https://hub.docker.com/r/garikoitz/anatrois)/[RTP-preproc](https://hub.docker.com/r/garikoitz/rtppreproc)/[RTP-pipeline](https://hub.docker.com/r/garikoitz/rtp-pipeline)
+4) **containers**: [anatROIs](https://hub.docker.com/r/garikoitz/anatrois)/[RTP-preproc](https://hub.docker.com/r/garikoitz/rtppreproc)/[RTP-pipeline](https://hub.docker.com/r/garikoitz/rtp-pipeline)
+
+5) **spm12**
+
+## Recommended
+Considering that you may work on Linux, the following soft are highly recommended to help you keep tract of your folder structure and to easy install the python packages.
+
+1) **tree 2.1.0**
+
+2) **miniconda 3**
+
+3) **git**
+
 
 
