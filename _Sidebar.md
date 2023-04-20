@@ -1,4 +1,4 @@
-* [Introduction](Home)
+* [Home](Home)
 * [Installation](Installation)
 * [How to use](How-to-use)
 * [Manual](Manual)
