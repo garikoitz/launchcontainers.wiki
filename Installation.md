@@ -42,7 +42,7 @@ singularity build heudiconv_0.11.6.sif docker://nipy/heudiconv:0.11.6
 5) **spm12**
 
 ## Recommended
-Considering that you may work on Linux, the following soft are highly recommended to help you keep tract of your folder structure and to easy install the python packages.
+Considering that you may work on Linux, the following soft is highly recommended to help you keep track of your folder structure and to easily install the Python packages.
 
 1) **tree 2.1.0**
 
