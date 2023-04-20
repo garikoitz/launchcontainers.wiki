@@ -33,7 +33,7 @@ Now you have opened your command line apps and started your project:
 &nbsp;&nbsp;&nbsp;&nbsp; navigate to nifti folder. The working directory will be `TESTDATA/PROJ01/nifti`
 
 
-2. Prepare required config files for launchcontainer. We will take the example of the anatROIS container in this practical tutorial. 
+**2.** Prepare required config files for launchcontainer. We will take the example of the anatROIS container in this practical tutorial. 
 
 &nbsp;&nbsp;&nbsp;&nbsp; Copy generic configs from `github/laucncontainer/example_configs`
 
@@ -50,14 +50,14 @@ Now you have opened your command line apps and started your project:
 
 > `$ python ~/github/launchcontainers/launchcontainers/launchcontainers.py -h`
 
-5. Use the prepare mode of launchcontainer to create symlinks and auto-check if all the required files are in place.
+**5.** Use the **prepare mode** of launchcontainer to create symlinks and auto-check if all the required files are in place.
 
 > `$ python ~/github/launchcontainers/launchcontainers/launchcontainers.py -lcc lc_config.yaml -ssl subSesList.txt -cc config.json` 
 
 &nbsp;&nbsp;&nbsp;&nbsp; (Hint: use `tab` to autofill the name of file and directory to reduce human error)
 
-6. Navigate to analysis folder`~/TESTDATA/PROJ01/nifti/derivatives/anatrois_4.2.7_7.1.1/analysis-####` to check if all three config files are copied and are the same as you wish.
+**6.** Navigate to analysis folder`~/TESTDATA/PROJ01/nifti/derivatives/anatrois_4.2.7_7.1.1/analysis-####` to check if all three config files are copied and are the same as you wish.
 
-7. After checking the configs and preparing the input file, you can use the launch mode to finally launch your jobs to cluster:
+**7.** After checking the configs and preparing the input file, you can use the **launch mode** to finally launch your jobs to cluster:
 
 > `$ python ~/github/launchcontainers/launchcontainers/launchcontainers.py -lcc lc_config.yaml -ssl subSesList.txt -cc config.json --run_lc` 
