@@ -41,6 +41,8 @@ singularity build heudiconv_0.11.6.sif docker://nipy/heudiconv:0.11.6
 
 5) **spm12**
 
+6) **Python packages in the `/launchcontainers/launchcontainers/must_install.txt`**
+
 ## Recommended
 Considering that you may work on Linux, the following soft is highly recommended to help you keep track of your folder structure and to easily install the Python packages.
 
