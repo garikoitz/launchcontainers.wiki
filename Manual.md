@@ -1,36 +1,46 @@
 # General workflow of launchcontainers
 
-0) Download the config files to your local path
+By now, we assume that you have already git cloned this repository at `github/launchcontainers` and installed all the required software. 
 
-1) Edit the config files to fit your analysis plan
+There are two types of config files.
+  * The .yaml file that is is used to control launchcontainers. This file will provide path information, which container to launch, in which HPC cluster and with what parameters. 
+  *  The config files specific to each container. They are required to control the analyses within the container. They are usually json files, but they can be yaml or other formats as well (we plan to migrate some of the json files to yaml in the future. 
+IMPORTANT: some containers might have MORE THAN ONE CONFIG FILES. For example, rtp-pipeline, which has config.json and tractparams.csv.
 
-2) Run launchcontainers.py in prepare file mode
+There are 
 
-3) Check if all the files are ready to go
 
-4) Run launchcontainers.py in launch mode
 
-# Practical instructions of launchcontainers
-By now, we assume that you have already git cloned this repository at `github/launchcontainers`, converted DICOM to nifti, and installed all the required software. 
 
-Now you have opened your command line apps and started your project:
-
-1. Create the project folder with your Dicom raw data, and converted nifti data. 
-
+These are the main steps to configure launchcontainers and run analyses within containers: 
+1. Create a project folder
 &nbsp;&nbsp;&nbsp;&nbsp; At your base directory: 
-> `$ mkdir /TESTDATA/PROJ01`
+> `$ mkdir /TESTDATA/PROJECT_NAME`
+and put your dicoms in the dicom/ directory
 
-&nbsp;&nbsp;&nbsp;&nbsp; navigate to PROJ01 folder by:
-> `$ cd /TESTDATA/PROJ01`
+1. Convert your dicoms with heudiconv (heudiconv right now is not part of launchcontainers, remove this when added), and use NORDIC or presurfer or whatever you need to use to have the files in nifti format. RESULT: you should have a PROJECT_NAME/nifti/ folder, with all subjects and sessions there with all the nifti files organized in BIDS format
 
-&nbsp;&nbsp;&nbsp;&nbsp; create dicom and nifti folder by:
-> `$ mkdir nifti dicom`
+1. Copy an launchcontainers/example_config.yaml to /nifti folder and edit it with your paths and containers versions and HPC requirements. Follow the instructions on the yaml file to know what every field means. How to edit the yaml file should be auto-explained in the file itself.
 
-&nbsp;&nbsp;&nbsp;&nbsp; copy your dicom and nifti data to corresponding folders:
-> `$ scp path/to/your/dicom ./dicom/`
-> `$ scp path/to/your/nifti ./nifti/`
+1. 
 
-&nbsp;&nbsp;&nbsp;&nbsp; navigate to nifti folder. The working directory will be `TESTDATA/PROJ01/nifti`
+
+
+Create the symlinks by running 'python launchcontainers.py -lcc .... -cc .... -ssl ....' (always without --run_lc)
+Check that all the symlinks are successfully created and that the configs are copied (use 'tree' command with color coding to check that there are not broken links)
+'cd' to nifti/derivatives/container_version/analysis-x/
+Edit config.json (tractparams.csv for the case of rtp-pipeline, etc..)
+Run the container by running 'python launchcontainers.py -lcc ./config_lc.yaml --run_lc'
+
+
+
+
+
+
+
+
+
+
 
 
 **2.** Prepare required config files for launchcontainer. We will take the example of the anatROIS container in this practical tutorial. 
