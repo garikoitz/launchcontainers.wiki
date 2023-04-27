@@ -10,7 +10,6 @@ This repository comprises codes to do the following:
 ## More documentation
 
 1. [Installation](Installation)
-2. [How to use](How-to-use)
-3. [Manual](Manual) 
-4. [Reporting and citation](reporting-citation) In this wiki page we include examples of how to report and cite RTP and all the included tools, it will change depending on the selected tools.
+2. [Manual](Manual) 
+3. [Reporting and citation](reporting-citation) In this wiki page we include examples of how to report and cite RTP and all the included tools, it will change depending on the selected tools.
 
