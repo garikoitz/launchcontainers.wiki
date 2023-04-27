@@ -39,7 +39,7 @@ singularity build heudiconv_0.11.6.sif docker://nipy/heudiconv:0.11.6
 
 4) **containers**: [anatROIs](https://hub.docker.com/r/garikoitz/anatrois)/[RTP-preproc](https://hub.docker.com/r/garikoitz/rtppreproc)/[RTP-pipeline](https://hub.docker.com/r/garikoitz/rtp-pipeline)
 
-5) **spm12**
+5) spm12 （currently for anatrois, rtppreproc, and rtp-pipeline we don't need this. It's for adding other containers in the future）
 
 6) **Python packages in the `/launchcontainers/launchcontainers/must_install.txt`**
 
