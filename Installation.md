@@ -1,49 +1,64 @@
-
-
 # Installation Procedure
-To install, you can simply clone this repository to local.
 
-`git clone https://github.com/garikoitz/launchcontainers.git`
+To install, you can simply clone this repository locally.
+
+```sh
+
+git clone https://github.com/garikoitz/launchcontainers.git
+
+```
 
 ***
 
 # Prerequisites
 
-## Must installed
+## Required
 
-To be able to run launchcontainer, the following software are MUST installed:
+To be able to run launchcontainer, the following software are required:
 
 1) **Python 3.10.9+**
 
-2) **singularity 3.5.2+** 
+2) **Singularity 3.5.2+** 
 
-&nbsp;&nbsp;&nbsp;&nbsp; To download singularity follow this link: https://docs.sylabs.io/guides/3.0/user-guide/installation.html 
+&ensp;&ensp;
+To download Singularity follow this link: https://docs.sylabs.io/guides/3.0/user-guide/installation.html 
 
-3) **heudiconv**
+3) **heudiconv 0.13.1+**
 
-&nbsp;&nbsp;&nbsp;&nbsp; (currently we need to use heudiconv to convert the dicom to nifti, in future release, we will try to let launchcontainer launch heudiconv)
+&ensp;&ensp;
+Currently, the `launchcontainers` is built for launching DWI analysis pipelines. In future versions, we will add more functionality to the `launchcontainers` so that it can launch the pRF pipeline, fMRIprep and etc. For now, we need to install heudiconv to convert the dicom to nifti, so that it fulfills the requirement of DWI analysis pipelines.
 
-&nbsp;&nbsp;&nbsp;&nbsp;To install heudiconv:
+&ensp;&ensp;
+To install heudiconv:
 
-```
+``` sh
 # To install heudiconv container in docker:
 docker pull nipy/heudiconv:0.11.6  # version 0.11.6 (not v0.11.6)
 
 
-# To install heudiconv container in singularity:
+# To install the heudiconv container in singularity:
 singularity build heudiconv_0.11.6.sif docker://nipy/heudiconv:0.11.6
 
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;Or download heudiconv following this link:https://hub.docker.com/r/nipy/heudiconv
+&ensp;&ensp;
+Or download heudiconv following this link:https://hub.docker.com/r/nipy/heudiconv
 
 
-4) **containers**: [anatROIs](https://hub.docker.com/r/garikoitz/anatrois)/[RTP-preproc](https://hub.docker.com/r/garikoitz/rtppreproc)/[RTP-pipeline](https://hub.docker.com/r/garikoitz/rtp-pipeline)
+4) **DWI analysis containers**: 
 
-5) spm12 （currently for anatrois, rtppreproc, and rtp-pipeline we don't need this. It's for adding other containers in the future）
+&ensp;&ensp;
+[anatROIs](https://hub.docker.com/r/garikoitz/anatrois)
 
-6) **Python packages in the `/launchcontainers/launchcontainers/must_install.txt`**
+&ensp;&ensp;
+[RTP-preproc](https://hub.docker.com/r/garikoitz/rtppreproc)
+
+&ensp;&ensp;
+[RTP-pipeline](https://hub.docker.com/r/garikoitz/rtp-pipeline)
+
+5) **Python packages in the `/launchcontainers/launchcontainers/requirement.txt`**
 
 ## Recommended
+
 Considering that you may work on Linux, the following soft is highly recommended to help you keep track of your folder structure and to easily install the Python packages.
 
 1) **tree 2.1.0**
