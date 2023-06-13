@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Installation](Installation)
-* [HowtoUseHeudiConv](HowtoUseHeurdiConv)
+* [How to Use HeuDiConv](HowtoUseHeurdiConv)
 * [Manual](Manual)
 * [Reporting and citation](reporting-citation)
 
