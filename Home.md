@@ -1,15 +1,16 @@
 # launchcontainers
 
-This repository comprises codes to do the following:
-* convert images from Dicom to Nifti and organized in BIDS structure using BIDScoin (or heudiconv docker container).
-* create symbolic links of data for running containers.
-* launch containers: anatROIs, RTP-preproc and RTP-pipeline.
+Launchcontainers is a **Python-based program** built to automatically launch DWI analysis pipelines. This program takes one `config.ymal` file, one `container.json` file, and one `subject-session-list.txt` file as inputs. Using **1 line** of bash command, it will automatically send jobs to HPC clusters regarding your computing demands. 
 
+This program is well-suited for multi-subject, multi-scan datasets. And it will save a lot of time if you need analysis your entire dataset with different parameters multiple times.  
+
+In future versions, we are trying to add more functionality to this repository so that you can launch all the MRI data analysis pipelines such as `fMRIprep`, `pRF pipelines` and etc. Please keep track of this repo and if you have any questions or suggestions, don't hesitate to contact Gari: garikoitz@gmail.com and Tiger: yl4874@nyu.edu 
 
 
 ## More documentation
 
 1. [Installation](Installation)
-2. [Manual](Manual) 
-3. [Reporting and citation](reporting-citation) In this wiki page we include examples of how to report and cite RTP and all the included tools, it will change depending on the selected tools.
+2. [HowtoUseHeudiConv](HowtoUseHeudiConv)
+3. [Manual](Manual) 
+4. [Reporting and citation](reporting-citation)
 
