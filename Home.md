@@ -1,3 +1,4 @@
+![logo launchcontainers](https://user-images.githubusercontent.com/48440236/262432285-053520da-d40c-4128-bf7c-d6f6d3bac21f.png)
 # launchcontainers
 
 Launchcontainers is a **Python-based program** built to automatically launch DWI analysis pipelines. This program takes one `config.ymal` file, one `container.json` file, and one `subject-session-list.txt` file as inputs. Using **1 line** of bash command, it will automatically send jobs to HPC clusters regarding your computing demands. 
