@@ -5,7 +5,7 @@ Launchcontainers is a **Python-based program** built to automatically launch DWI
 
 This program is well-suited for multi-subject, multi-scan datasets. And it will save a lot of time if you need analysis your entire dataset with different parameters multiple times.  
 
-In future versions, we are trying to add more functionality to this repository so that you can launch all the MRI data analysis pipelines such as `fMRIprep`, `pRF pipelines` and etc. Please keep track of this repo and if you have any questions or suggestions, don't hesitate to contact Gari: garikoitz@gmail.com and Tiger: yl4874@nyu.edu 
+In future versions, we are trying to add more functionality to this repository so that you can launch all the MRI data analysis pipelines such as `Heudiconv`, `fMRIprep`, `pRF pipelines` and etc. Please keep track of this repo and if you have any questions or suggestions, don't hesitate to contact Gari: garikoitz@gmail.com and Tiger: yongninglei@gmail.com 
 
 
 ## More documentation
