@@ -1,6 +1,6 @@
-* [Home](Home)
-* [Installation](Installation)
-* [How to Use](How-to-use)
-* [Reporting, Contribution, and citation](reporting-citation)
-* [Supplyment: How to use HeuDiConv](How-to-Use-HeuDiConv)
+* [Home](1.-Home)
+* [Installation](2.-Installation)
+* [How to Use](3.-How-to-use)
+* [Reporting, Contribution, and citation](4.-reporting-citation)
+* [Supplyment: How to use HeuDiConv](5.-How-to-Use-HeuDiConv)
 
