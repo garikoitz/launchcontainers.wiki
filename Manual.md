@@ -75,7 +75,7 @@ or
 ```sh
 launchcontainers --help
 ```
-- Run `prepare` mode to create symlinks and auto-check if all the required files are in place.(Descriptions in [workflow](3.-Workflow#-`Launchcontainers`-Workflow))
+- Run `prepare` mode to create symlinks and auto-check if all the required files are in place.(Descriptions in [workflow](Home#-Workflow-of-`Launchcontainers`))
 ```sh
 launchcontainers --lcc $path_to_config.yml -ssl $path_to_subseslist.txt -cc $path_to_config_file(s)
 ``` 
@@ -84,7 +84,7 @@ launchcontainers --lcc $path_to_config.yml -ssl $path_to_subseslist.txt -cc $pat
 ### 6. Check that all the symlinks are successfully created and all the configs are copied 
     - Use 'tree' command with color coding to check that there are no broken links
 
-### 7. Run `launchcontainers` in **`run` mode**
+### 7. Run `launchcontainers` in **`run` mode** (Descriptions in [workflow](Home#-Workflow-of-`Launchcontainers`))
 ```sh
 launchcontainers --lcc $path_to_config.yml -ssl $path_to_subseslist.txt -cc $path_to_config_file(s) --run_lc
 ```
