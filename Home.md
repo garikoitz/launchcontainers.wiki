@@ -10,8 +10,9 @@ In future versions, we are trying to add more functionality to this repository s
 
 ## More documentation
 
-1. [Installation](Installation)
-2. [How to Use HeudiConv](How-to-Use-HeuDiConv)
-3. [Manual](Manual) 
-4. [Reporting and citation](reporting-citation)
+* [Home](Home)
+* [Installation](Installation)
+* [How to Use](Manual)
+* [Reporting, Contribution, and citation](reporting-citation)
+* [Supplyment: How to use HeuDiConv](How-to-Use-HeuDiConv)
 
