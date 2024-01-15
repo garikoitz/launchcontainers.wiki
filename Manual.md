@@ -66,7 +66,7 @@ This section describes the main steps we go through from raw dicoms to final tra
 
 
 
-### 5. Run `launchcontainers` in **`prepare` mode**. 
+### 5. Run `launchcontainers` in **`prepare` mode**. (Descriptions in [workflow](Home#-Workflow-of-`Launchcontainers`))
 - (optional) Check the documentation and help for launchcontainer, it will give you some explanation on the flags: 
 ```sh
 launchcontainers -h
@@ -75,7 +75,7 @@ or
 ```sh
 launchcontainers --help
 ```
-- Run `prepare` mode to create symlinks and auto-check if all the required files are in place.(Descriptions in [workflow](Home#-Workflow-of-`Launchcontainers`))
+- Run `prepare` mode to create symlinks and auto-check if all the required files are in place.
 ```sh
 launchcontainers --lcc $path_to_config.yml -ssl $path_to_subseslist.txt -cc $path_to_config_file(s)
 ``` 
