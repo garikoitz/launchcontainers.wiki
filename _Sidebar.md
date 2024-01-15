@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Installation](Installation)
 * [Manual](Manual)
-    - [Edit configs](Manual###-4.-Edit-the-configs)
+    - [Edit configs](Manual)
     - [Launch `prepare` mode](Manual)
     - [Launch `run` mode](Manual)
 * [Reporting, Contribution, and citation](Reporting,-Contributing,-and-Citation)
