@@ -26,8 +26,11 @@ In future versions, we will add more functionalities so that you can launch all 
 
 # More documentation
 
-* [Home](1.-Home)
-* [Installation](2.-Installation)
-* [How to Use](3.-How-to-use)
-* [Reporting, Contribution, and citation](4.-Reporting,-Contributing,-and-Citation)
-* [Supplyment: How to use HeuDiConv](5.-How-to-Use-HeuDiConv)
+* [Home](Home)
+* [Installation](Installation)
+* [Manual](Manual)
+    - [Edit configs](Manual)
+    - [Launch `prepare` mode](Manual)
+    - [Launch `run` mode](Manual)
+* [Reporting, Contribution, and citation](Reporting,-Contributing,-and-Citation)
+* [Supplement: How to use HeuDiConv](How-to-Use-HeuDiConv)
