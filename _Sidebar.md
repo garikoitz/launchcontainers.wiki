@@ -1,6 +1,9 @@
 * [Home](Home)
-* [Installation](2.-Installation)
-* [How to Use](3.-How-to-use)
-* [Reporting, Contribution, and citation](4.-Reporting,-Contributing,-and-Citation)
-* [Supplyment: How to use HeuDiConv](5.-How-to-Use-HeuDiConv)
+* [Installation](Installation)
+* [Manual](Manual)
+    - [Edit configs](Manual###-4.-Edit-the-configs)
+    - [Launch `prepare` mode]()
+    - [Launch `run` mode]()
+* [Reporting, Contribution, and citation](Reporting,-Contributing,-and-Citation)
+* [Supplement: How to use HeuDiConv](Supplement:-How-to-Use-HeuDiConv)
 
