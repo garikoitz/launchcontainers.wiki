@@ -1,4 +1,4 @@
-* [Home](1.-Home)
+* [Home](Home)
 * [Installation](2.-Installation)
 * [How to Use](3.-How-to-use)
 * [Reporting, Contribution, and citation](4.-Reporting,-Contributing,-and-Citation)
