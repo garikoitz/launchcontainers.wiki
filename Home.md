@@ -9,7 +9,7 @@ Welcome to the launchcontainers wiki!
 In future versions, we will add more functionalities so that you can launch all the MRI data analysis pipelines such as `Heudiconv`, `fMRIprep`, `pRF pipelines` and etc. Please keep track of this repo and if you have any questions or suggestions, don't hesitate to contact Gari: garikoitz@gmail.com and Tiger: t.lei@bcbl.eu 
 
 
-## More documentation
+# More documentation
 
 * [Home](1.-Home)
 * [Installation](2.-Installation)
