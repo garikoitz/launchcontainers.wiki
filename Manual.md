@@ -2,8 +2,7 @@ This section describes the main steps we go through from raw dicoms to final tra
 
 ## Sequences used:
 - structural MRI: MP2RAGE
-- functional MRI: multiband NORDIC sequence
-- diffusion MRI: NORDIC sequence
+- diffusion MRI: NORDIC 
 
 ## Main steps:
 ### 1. Make project folder following BIDS specification, and put dicom data under `basedir/dicom/`
