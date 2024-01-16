@@ -39,7 +39,7 @@ This section describes the main steps we go through from raw dicoms to final tra
          ├── ...
 
 ### 2. Convert dicoms to nifti. Store the nifti under `basedir/BIDS/`
-- Use [HeuDiConv](How-to-Use-HeuDiConv) to convert dicom files to nifti files. 
+- (optional) Use [HeuDiConv](How-to-Use-HeuDiConv) to convert dicom files to nifti files. 
 - Under nifti folder, preprocess raw nifti to final nifti. 
     - MP2RAGE T1 needs to run [presurfer](https://github.com/srikash/presurfer) 
     - NORDIC dwi needs to run [NORDIC](https://github.com/SteenMoeller/NORDIC_Raw)
@@ -82,7 +82,7 @@ launchcontainers --lcc $path_to_config.yml -ssl $path_to_subseslist.txt -cc $pat
 - **ATTENTION** If your container has more than one **container_config**, put them here one after the other separated with one white space ` `. 
 
 ### 6. Check that all the symlinks are successfully created and all the configs are copied 
-    - Use 'tree' command with color coding to check that there are no broken links
+- Use 'tree' command with color coding to check that there are no broken links
 
 ### 7. Run `launchcontainers` in **`run` mode** (Descriptions in [workflow](Home#-Workflow-of-`Launchcontainers`))
 ```sh
