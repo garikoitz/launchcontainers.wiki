@@ -44,8 +44,8 @@ type: system module
 type: environment setting
 
 &ensp;&ensp;&ensp;&ensp;
-version: 3.10.9
-
+version: 3.9-3.11
+**Stable version**: 3.10.9 all the development are done under 3.10.9
 
 ### Recommended
 
