@@ -39,7 +39,7 @@ This section describes the main steps we go through from raw dicoms to final tra
          ├── ...
 
 ### 2. Convert dicoms to nifti. Store the nifti under `basedir/BIDS/`
-- Use [HeuDiConv](5.-How-to-Use-HeuDiConv) to convert dicom files to nifti files. 
+- Use [HeuDiConv](How-to-Use-HeuDiConv) to convert dicom files to nifti files. 
 - Under nifti folder, preprocess raw nifti to final nifti. 
     - MP2RAGE T1 needs to run [presurfer](https://github.com/srikash/presurfer) 
     - NORDIC dwi needs to run [NORDIC](https://github.com/SteenMoeller/NORDIC_Raw)
